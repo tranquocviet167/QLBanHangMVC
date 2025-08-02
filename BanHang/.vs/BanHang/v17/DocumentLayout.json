@@ -1,0 +1,505 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\hanghoa\\productitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\hanghoa\\productitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\viewmodels\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\viewmodels\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\cart\\paymentfail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\cart\\paymentfail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\services\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\services\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\viewmodels\\vnpaymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\viewmodels\\vnpaymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\helpers\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\helpers\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\data\\banhangcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\data\\banhangcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\controllers\\hanghoascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\controllers\\hanghoascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\controllers\\hanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\controllers\\hanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\khachhang\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\khachhang\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\shared\\_layoutvegetable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\shared\\_layoutvegetable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\hanghoas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\hanghoas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\views\\hanghoas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\views\\hanghoas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|e:\\duan\\csharp.net\\d\u1EF1 \u00E1n b\u00E1n h\u00E0ngcsharp.net\\banhang\\banhang\\wwwroot\\chackout.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A997D8ED-326B-45D5-9562-9964AC202444}|BanHang\\BanHang.csproj|solutionrelative:banhang\\wwwroot\\chackout.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\appsettings.json",
+              "RelativeDocumentMoniker": "BanHang\\appsettings.json",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\appsettings.json",
+              "RelativeToolTip": "BanHang\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-31T23:33:03.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T02:57:54.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAwDgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T01:16:53.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductItem.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\HangHoa\\ProductItem.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\HangHoa\\ProductItem.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\HangHoa\\ProductItem.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\HangHoa\\ProductItem.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T02:47:50.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MySetting.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Helpers\\MySetting.cs",
+              "RelativeDocumentMoniker": "BanHang\\Helpers\\MySetting.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Helpers\\MySetting.cs",
+              "RelativeToolTip": "BanHang\\Helpers\\MySetting.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T02:40:31.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\ViewModels\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "BanHang\\ViewModels\\CheckoutVM.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\ViewModels\\CheckoutVM.cs",
+              "RelativeToolTip": "BanHang\\ViewModels\\CheckoutVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T02:33:03.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VnPayService.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Services\\VnPayService.cs",
+              "RelativeDocumentMoniker": "BanHang\\Services\\VnPayService.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Services\\VnPayService.cs",
+              "RelativeToolTip": "BanHang\\Services\\VnPayService.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAgwBYAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T01:17:07.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentFail.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\PaymentFail.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\Cart\\PaymentFail.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\PaymentFail.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\Cart\\PaymentFail.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T02:02:06.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Program.cs",
+              "RelativeDocumentMoniker": "BanHang\\Program.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Program.cs",
+              "RelativeToolTip": "BanHang\\Program.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAADIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T02:05:02.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "BanHang\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\CartController.cs",
+              "RelativeToolTip": "BanHang\\Controllers\\CartController.cs",
+              "ViewState": "AQIAANkAAAAAAAAAAAAEwOUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T01:14:06.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IVnPayService.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Services\\IVnPayService.cs",
+              "RelativeDocumentMoniker": "BanHang\\Services\\IVnPayService.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Services\\IVnPayService.cs",
+              "RelativeToolTip": "BanHang\\Services\\IVnPayService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T01:14:03.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VnPaymentResponseModel.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\ViewModels\\VnPaymentResponseModel.cs",
+              "RelativeDocumentMoniker": "BanHang\\ViewModels\\VnPaymentResponseModel.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\ViewModels\\VnPaymentResponseModel.cs",
+              "RelativeToolTip": "BanHang\\ViewModels\\VnPaymentResponseModel.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAowBAAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T01:06:15.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VnPayLibrary.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Helpers\\VnPayLibrary.cs",
+              "RelativeDocumentMoniker": "BanHang\\Helpers\\VnPayLibrary.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Helpers\\VnPayLibrary.cs",
+              "RelativeToolTip": "BanHang\\Helpers\\VnPayLibrary.cs",
+              "ViewState": "AQIAAG0AAAAAAAAAAADwv38AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T01:01:05.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "BanHang\\Controllers\\KhachHangController.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "BanHang\\Controllers\\KhachHangController.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAA1wCsAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T02:41:03.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BanHangContext.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Data\\BanHangContext.cs",
+              "RelativeDocumentMoniker": "BanHang\\Data\\BanHangContext.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Data\\BanHangContext.cs",
+              "RelativeToolTip": "BanHang\\Data\\BanHangContext.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAA7wDYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:36:38.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaypalClient.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Helpers\\PaypalClient.cs",
+              "RelativeDocumentMoniker": "BanHang\\Helpers\\PaypalClient.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Helpers\\PaypalClient.cs",
+              "RelativeToolTip": "BanHang\\Helpers\\PaypalClient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAOIAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:37:39.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\KhachHang\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\KhachHang\\DangKy.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\KhachHang\\DangKy.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\KhachHang\\DangKy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T01:00:43.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HangHoasController.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\HangHoasController.cs",
+              "RelativeDocumentMoniker": "BanHang\\Controllers\\HangHoasController.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\HangHoasController.cs",
+              "RelativeToolTip": "BanHang\\Controllers\\HangHoasController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:56:42.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BanHang\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BanHang\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:56:43.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\KhachHang\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\KhachHang\\DangNhap.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\KhachHang\\DangNhap.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\KhachHang\\DangNhap.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T12:51:47.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HangHoaController.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\HangHoaController.cs",
+              "RelativeDocumentMoniker": "BanHang\\Controllers\\HangHoaController.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Controllers\\HangHoaController.cs",
+              "RelativeToolTip": "BanHang\\Controllers\\HangHoaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:56:41.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "BanHang\\ViewModels\\LoginVM.cs",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "BanHang\\ViewModels\\LoginVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T03:45:31.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\HangHoas\\Create.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\HangHoas\\Create.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\HangHoas\\Create.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\HangHoas\\Create.cshtml",
+              "ViewState": "AQIAADcAAAAAAAAAAAAhwEIAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T03:08:47.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\KhachHang\\Profile.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\KhachHang\\Profile.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\KhachHang\\Profile.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\KhachHang\\Profile.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T03:49:12.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_LayoutVegetable.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Shared\\_LayoutVegetable.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\Shared\\_LayoutVegetable.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Shared\\_LayoutVegetable.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\Shared\\_LayoutVegetable.cshtml",
+              "ViewState": "AQIAAHcAAAAAAAAAAAAhwIoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T01:46:25.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T01:48:36.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\HangHoas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BanHang\\Views\\HangHoas\\Edit.cshtml",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\Views\\HangHoas\\Edit.cshtml",
+              "RelativeToolTip": "BanHang\\Views\\HangHoas\\Edit.cshtml",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAhwFEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T03:08:56.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "chackout.html",
+              "DocumentMoniker": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\wwwroot\\chackout.html",
+              "RelativeDocumentMoniker": "BanHang\\wwwroot\\chackout.html",
+              "ToolTip": "E:\\DuAn\\CSharp.NET\\D\u1EF1 \u00E1n B\u00E1n H\u00E0ngCSharp.NET\\BanHang\\BanHang\\wwwroot\\chackout.html",
+              "RelativeToolTip": "BanHang\\wwwroot\\chackout.html",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAAAH8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-07-25T01:58:53.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
